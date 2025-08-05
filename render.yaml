@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: gold-sentiment-bot
+    runtime: python
+    buildCommand: ""
+    startCommand: "python sentiment_engine.py"
+    envVars: []
